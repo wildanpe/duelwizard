@@ -1,6 +1,4 @@
-﻿using System.Xml.Linq;
-
-wizard wizardA = new wizard("mak lampir", 5);
+﻿wizard wizardA = new wizard("mak lampir", 5);
 wizard wizardB = new wizard("nirmala", 10);
 
 Console.WriteLine("permainan dimulai");
